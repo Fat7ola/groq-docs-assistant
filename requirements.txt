@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+sentence-transformers
